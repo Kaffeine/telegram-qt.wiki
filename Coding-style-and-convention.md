@@ -1,1 +1,18 @@
+## Coding Style
+
+The general rule is to follow the KDE [Frameworks Codings Style](https://techbase.kde.org/Policies/Frameworks_Coding_Style).
+
+Other rules in this document extends and supersides Qt and KDE styling guides.
+
+### Line Breaks
+Try to keep lines shorter than 100 characters, inserting line breaks as necessary.
+- Consider 100 as the hard limit for header files
+- Consider 120 as the hard limit for source files
+
+## Coding Convention
+
 - Prefer `QLatin1String` over `QStringLiteral` for error messages without arguments (optimize the memory footprint instead of the performance of `error` code paths)
+
+## Git-related conventions
+
+Follow [the seven rules](https://chris.beams.io/posts/git-commit/) by Chris Beams.
