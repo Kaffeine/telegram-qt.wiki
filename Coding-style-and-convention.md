@@ -13,6 +13,13 @@ Try to keep lines shorter than 100 characters, inserting line breaks as necessar
 
 - Prefer `QLatin1String` over `QStringLiteral` for error messages without arguments (optimize the memory footprint instead of the performance of `error` code paths)
 
+## CMake Coding Convention
+
+- Leave no space between the command and its opening parenthesis
+- 4 spaces are used for indentation
+- Tabs are not allowed
+- Always use lower-case for commands
+
 ## Git-related conventions
 
 Follow [the seven rules](https://chris.beams.io/posts/git-commit/) by Chris Beams.
