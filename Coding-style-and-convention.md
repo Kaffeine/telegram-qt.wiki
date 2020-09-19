@@ -5,6 +5,7 @@ The general rule is to follow the KDE [Frameworks Codings Style](https://techbas
 Other rules in this document extends and supersides Qt and KDE styling guides.
 
 ### Line Breaks
+
 Try to keep lines shorter than 100 characters, inserting line breaks as necessary.
 - Consider 100 as the hard limit for header files
 - Consider 120 as the hard limit for source files
@@ -15,9 +16,9 @@ Try to keep lines shorter than 100 characters, inserting line breaks as necessar
 
 ## QML Coding Convention
 
-Ontop of the official [QML Coding Convention](https://doc.qt.io/qt-5/qml-codingconventions.html)
+In addition to the official [QML Coding Convention](https://doc.qt.io/qt-5/qml-codingconventions.html)
 
-- Object `id` names should end with underscore.
+- Object `id` names should end with an underscore.
 
 ## CMake Coding Convention
 
