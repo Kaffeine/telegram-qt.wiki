@@ -13,6 +13,12 @@ Try to keep lines shorter than 100 characters, inserting line breaks as necessar
 
 - Prefer `QLatin1String` over `QStringLiteral` for error messages without arguments (optimize the memory footprint instead of the performance of `error` code paths)
 
+## QML Coding Convention
+
+Ontop of the official [QML Coding Convention](https://doc.qt.io/qt-5/qml-codingconventions.html)
+
+- Object `id` names should end with underscore.
+
 ## CMake Coding Convention
 
 - Leave no space between the command and its opening parenthesis
