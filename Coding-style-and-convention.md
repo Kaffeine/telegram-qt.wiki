@@ -10,9 +10,12 @@ Try to keep lines shorter than 100 characters, inserting line breaks as necessar
 - Consider 100 as the hard limit for header files
 - Consider 120 as the hard limit for source files
 
-## Coding Convention
+# Coding Convention
+
+## C++ Conventions
 
 - Prefer `QLatin1String` over `QStringLiteral` for error messages without arguments (optimize the memory footprint instead of the performance of `error` code paths)
+- Check Qt version with `#if QT_VERSION < QT_VERSION_CHECK(x, y, z)` with the old/legacy code going first and the modern code in `#else`.
 
 ## QML Coding Convention
 
